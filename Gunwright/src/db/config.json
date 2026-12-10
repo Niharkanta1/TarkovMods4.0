@@ -57,6 +57,36 @@
         "minSalesSum": 0,
         "minStanding": 0,
         "repair_price_coef": 175
+      },
+      {
+        "buy_price_coef": 100,
+        "exchange_price_coef": 0,
+        "heal_price_coef": 0,
+        "insurance_price_coef": 10,
+        "minLevel": 2,
+        "minSalesSum": 500000,
+        "minStanding": 0,
+        "repair_price_coef": 175
+      },
+      {
+        "buy_price_coef": 100,
+        "exchange_price_coef": 0,
+        "heal_price_coef": 0,
+        "insurance_price_coef": 10,
+        "minLevel": 3,
+        "minSalesSum": 1500000,
+        "minStanding": 0,
+        "repair_price_coef": 175
+      },
+      {
+        "buy_price_coef": 100,
+        "exchange_price_coef": 0,
+        "heal_price_coef": 0,
+        "insurance_price_coef": 10,
+        "minLevel": 4,
+        "minSalesSum": 3000000,
+        "minStanding": 0,
+        "repair_price_coef": 175
       }
     ],
     "medic": false,
@@ -76,10 +106,14 @@
     "surname": " ",
     "unlockedByDefault": true
   },
+  "EnableArmorOffers": true,
+  "EnableHighTierAmmoOffers": true,
   "GearPresets": [
     {
       "RootTpl": "66b5f6985891c84aab75ca76",
-      "Attachments": []
+      "Attachments": [],
+      "IsArmor": false,
+      "LoyaltyLevel": 1
     },
     {
       "RootTpl": "5b40e2bc5acfc40016388216",
@@ -96,7 +130,9 @@
           "Slot": "Helmet_ears",
           "Tpl": "657112ce22996eaf110881fb"
         }
-      ]
+      ],
+      "IsArmor": true,
+      "LoyaltyLevel": 2
     },
     {
       "RootTpl": "5c17a7ed2e2216152142459c",
@@ -117,11 +153,15 @@
           "Slot": "mod_equipment_000",
           "Tpl": "5a16b7e1fcdbcb00165aa6c9"
         }
-      ]
+      ],
+      "IsArmor": true,
+      "LoyaltyLevel": 2
     },
     {
       "RootTpl": "68bf405779c8186398099017",
-      "Attachments": []
+      "Attachments": [],
+      "IsArmor": false,
+      "LoyaltyLevel": 1
     },
     {
       "RootTpl": "5ac8d6885acfc400180ae7b0",
@@ -142,7 +182,9 @@
           "Slot": "mod_equipment_000",
           "Tpl": "5a16badafcdbcb001865f72d"
         }
-      ]
+      ],
+      "IsArmor": true,
+      "LoyaltyLevel": 3
     },
     {
       "RootTpl": "5b4329f05acfc47a86086aa1",
@@ -167,11 +209,15 @@
           "Slot": "Helmet_ears",
           "Tpl": "65711b706d197c216005b31c"
         }
-      ]
+      ],
+      "IsArmor": true,
+      "LoyaltyLevel": 3
     },
     {
       "RootTpl": "6570aead4d84f81fd002a033",
-      "Attachments": []
+      "Attachments": [],
+      "IsArmor": false,
+      "LoyaltyLevel": 1
     },
     {
       "RootTpl": "5ea17ca01412a1425304d1c0",
@@ -188,7 +234,9 @@
           "Slot": "mod_nvg",
           "Tpl": "5ea18c84ecf1982c7712d9a2"
         }
-      ]
+      ],
+      "IsArmor": true,
+      "LoyaltyLevel": 3
     },
     {
       "RootTpl": "5e01ef6886f77445f643baa4",
@@ -209,7 +257,9 @@
           "Slot": "mod_equipment_000",
           "Tpl": "5e00cfa786f77469dc6e5685"
         }
-      ]
+      ],
+      "IsArmor": true,
+      "LoyaltyLevel": 2
     },
     {
       "RootTpl": "5aa7e276e5b5b000171d0647",
@@ -230,7 +280,9 @@
           "Slot": "mod_equipment",
           "Tpl": "5aa7e373e5b5b000137b76f0"
         }
-      ]
+      ],
+      "IsArmor": true,
+      "LoyaltyLevel": 3
     },
     {
       "RootTpl": "5f60c74e3b85f6263c145586",
@@ -251,7 +303,9 @@
           "Slot": "mod_equipment",
           "Tpl": "5f60c85b58eff926626a60f7"
         }
-      ]
+      ],
+      "IsArmor": true,
+      "LoyaltyLevel": 3
     },
     {
       "RootTpl": "5c0e874186f7745dc7616606",
@@ -272,15 +326,113 @@
           "Slot": "mod_equipment",
           "Tpl": "5c0e842486f77443a74d2976"
         }
-      ]
+      ],
+      "IsArmor": true,
+      "LoyaltyLevel": 3
     },
     {
       "RootTpl": "657089638db3adca1009f4ca",
-      "Attachments": []
+      "Attachments": [],
+      "IsArmor": true,
+      "LoyaltyLevel": 2
     },
     {
       "RootTpl": "628e4e576d783146b124c64d",
-      "Attachments": []
+      "Attachments": [],
+      "IsArmor": false,
+      "LoyaltyLevel": 1
+    },
+    {
+      "RootTpl": "5c06c6a80db834001b735491",
+      "Attachments": [
+        {
+          "Slot": "Helmet_top",
+          "Tpl": "6571199565daf6aa960c9b10"
+        },
+        {
+          "Slot": "Helmet_back",
+          "Tpl": "657119d49eb8c145180dbb95"
+        },
+        {
+          "Slot": "Helmet_ears",
+          "Tpl": "657119fea330b8c9060f7afc"
+        }
+      ],
+      "LoyaltyLevel": 2,
+      "IsArmor": true
+    },
+    {
+      "RootTpl": "5d5e7d28a4b936645d161203",
+      "Attachments": [
+        {
+          "Slot": "Helmet_top",
+          "Tpl": "657f8a8d7db258e5600fe33d"
+        },
+        {
+          "Slot": "Helmet_back",
+          "Tpl": "657f8b05f4c82973640b2348"
+        },
+        {
+          "Slot": "mod_nvg",
+          "Tpl": "5a16b8a9fcdbcb00165aa6ca"
+        }
+      ],
+      "LoyaltyLevel": 3,
+      "IsArmor": true
+    },
+    {
+      "RootTpl": "5f60b34a41e30a4ab12a6947",
+      "Attachments": [
+        {
+          "Slot": "mod_equipment_000",
+          "Tpl": "5f60c076f2bcbb675b00dac2"
+        },
+        {
+          "Slot": "mod_equipment_002",
+          "Tpl": "5f60b85bbdb8e27dee3dc985"
+        },
+        {
+          "Slot": "Helmet_top",
+          "Tpl": "657bbad7a1c61ee0c3036323"
+        },
+        {
+          "Slot": "Helmet_back",
+          "Tpl": "657bbb31b30eca9763051183"
+        }
+      ],
+      "LoyaltyLevel": 3,
+      "IsArmor": true
+    },
+    {
+      "RootTpl": "5a154d5cfcdbcb001a3b00da",
+      "Attachments": [
+        {
+          "Slot": "mod_equipment_000",
+          "Tpl": "5a16badafcdbcb001865f72d"
+        },
+        {
+          "Slot": "mod_nvg",
+          "Tpl": "5ea058e01dbce517f324b3e2"
+        },
+        {
+          "Slot": "mod_equipment_001",
+          "Tpl": "5a16b9fffcdbcb0176308b34"
+        },
+        {
+          "Slot": "mod_equipment_002",
+          "Tpl": "5c0e66e2d174af02a96252f4"
+        },
+        {
+          "Slot": "Helmet_top",
+          "Tpl": "657f8ec5f4c82973640b234c"
+        },
+        {
+          "Slot": "Helmet_back",
+          "Tpl": "657f8f10f4c82973640b2350"
+        }
+      ],
+      "LoyaltyLevel": 4,
+      "IsArmor": true
     }
   ],
   "ArmorPresets": [
@@ -322,8 +474,26 @@
         {
           "Slot": "Groin_back",
           "Tpl": "6575c326c6700bd6b40e8a80"
+        },
+        {
+          "Slot": "Front_plate",
+          "Tpl": "656fa8d700d62bcd2e024084"
+        },
+        {
+          "Slot": "Back_plate",
+          "Tpl": "656fa8d700d62bcd2e024084"
+        },
+        {
+          "Slot": "Left_side_plate",
+          "Tpl": "6557458f83942d705f0c4962"
+        },
+        {
+          "Slot": "Right_side_plate",
+          "Tpl": "6557458f83942d705f0c4962"
         }
-      ]
+      ],
+      "LoyaltyLevel": 3,
+      "IsArmor": true
     },
     {
       "RootTpl": "5b44cf1486f77431723e3d05",
@@ -355,8 +525,26 @@
         {
           "Slot": "Soft_armor_front",
           "Tpl": "6575c3b3dc9932aed601c5f4"
+        },
+        {
+          "Slot": "Front_plate",
+          "Tpl": "656fa8d700d62bcd2e024084"
+        },
+        {
+          "Slot": "Back_plate",
+          "Tpl": "656fa8d700d62bcd2e024084"
+        },
+        {
+          "Slot": "Left_side_plate",
+          "Tpl": "6557458f83942d705f0c4962"
+        },
+        {
+          "Slot": "Right_side_plate",
+          "Tpl": "6557458f83942d705f0c4962"
         }
-      ]
+      ],
+      "LoyaltyLevel": 3,
+      "IsArmor": true
     },
     {
       "RootTpl": "5f5f41476bdad616ad46d631",
@@ -388,8 +576,26 @@
         {
           "Slot": "Soft_armor_front",
           "Tpl": "65731b46cea9255e2102360a"
+        },
+        {
+          "Slot": "Front_plate",
+          "Tpl": "656f664200d62bcd2e024077"
+        },
+        {
+          "Slot": "Back_plate",
+          "Tpl": "657b2797c3dbcb01d60c35ea"
+        },
+        {
+          "Slot": "Left_side_plate",
+          "Tpl": "654a4f8bc721968a4404ef18"
+        },
+        {
+          "Slot": "Right_side_plate",
+          "Tpl": "654a4f8bc721968a4404ef18"
         }
-      ]
+      ],
+      "LoyaltyLevel": 3,
+      "IsArmor": true
     },
     {
       "RootTpl": "5ab8e79e86f7742d8b372e78",
@@ -413,8 +619,26 @@
         {
           "Slot": "Soft_armor_front",
           "Tpl": "65732688d9d89ff7ac0d9c4c"
+        },
+        {
+          "Slot": "Front_plate",
+          "Tpl": "656f611f94b480b8a500c0db"
+        },
+        {
+          "Slot": "Back_plate",
+          "Tpl": "656fa8d700d62bcd2e024084"
+        },
+        {
+          "Slot": "Left_side_plate",
+          "Tpl": "6557458f83942d705f0c4962"
+        },
+        {
+          "Slot": "Right_side_plate",
+          "Tpl": "6557458f83942d705f0c4962"
         }
-      ]
+      ],
+      "LoyaltyLevel": 3,
+      "IsArmor": true
     },
     {
       "RootTpl": "60a3c68c37ea821725773ef5",
@@ -446,8 +670,26 @@
         {
           "Slot": "Shoulder_r",
           "Tpl": "6573337f2cc8dfad2c0a3da7"
+        },
+        {
+          "Slot": "Front_plate",
+          "Tpl": "656fa8d700d62bcd2e024084"
+        },
+        {
+          "Slot": "Back_plate",
+          "Tpl": "656fa8d700d62bcd2e024084"
+        },
+        {
+          "Slot": "Left_side_plate",
+          "Tpl": "6557458f83942d705f0c4962"
+        },
+        {
+          "Slot": "Right_side_plate",
+          "Tpl": "6557458f83942d705f0c4962"
         }
-      ]
+      ],
+      "LoyaltyLevel": 3,
+      "IsArmor": true
     },
     {
       "RootTpl": "5e4ac41886f77406a511c9a8",
@@ -467,8 +709,26 @@
         {
           "Slot": "soft_armor_front",
           "Tpl": "6575ef599c7cad336508e453"
+        },
+        {
+          "Slot": "front_plate",
+          "Tpl": "65573fa5655447403702a816"
+        },
+        {
+          "Slot": "back_plate",
+          "Tpl": "65573fa5655447403702a816"
+        },
+        {
+          "Slot": "left_side_plate",
+          "Tpl": "6557458f83942d705f0c4962"
+        },
+        {
+          "Slot": "right_side_plate",
+          "Tpl": "6557458f83942d705f0c4962"
         }
-      ]
+      ],
+      "LoyaltyLevel": 3,
+      "IsArmor": true
     },
     {
       "RootTpl": "5b44d0de86f774503d30cba8",
@@ -500,8 +760,26 @@
         {
           "Slot": "Soft_armor_front",
           "Tpl": "6575c342efc786cd9101a5e5"
+        },
+        {
+          "Slot": "Front_plate",
+          "Tpl": "656fa8d700d62bcd2e024084"
+        },
+        {
+          "Slot": "Back_plate",
+          "Tpl": "656fa8d700d62bcd2e024084"
+        },
+        {
+          "Slot": "Left_side_plate",
+          "Tpl": "6557458f83942d705f0c4962"
+        },
+        {
+          "Slot": "Right_side_plate",
+          "Tpl": "6557458f83942d705f0c4962"
         }
-      ]
+      ],
+      "LoyaltyLevel": 3,
+      "IsArmor": true
     },
     {
       "RootTpl": "545cdb794bdc2d3a198b456a",
@@ -537,8 +815,26 @@
         {
           "Slot": "Soft_armor_front",
           "Tpl": "6575ce3716c2762fba0057fd"
+        },
+        {
+          "Slot": "Front_plate",
+          "Tpl": "656fa8d700d62bcd2e024084"
+        },
+        {
+          "Slot": "Back_plate",
+          "Tpl": "656fa8d700d62bcd2e024084"
+        },
+        {
+          "Slot": "Left_side_plate",
+          "Tpl": "6557458f83942d705f0c4962"
+        },
+        {
+          "Slot": "Right_side_plate",
+          "Tpl": "6557458f83942d705f0c4962"
         }
-      ]
+      ],
+      "LoyaltyLevel": 3,
+      "IsArmor": true
     },
     {
       "RootTpl": "60a283193cb70855c43a381d",
@@ -574,32 +870,245 @@
         {
           "Slot": "Soft_armor_front",
           "Tpl": "6575d561b15fef3dd4051670"
+        },
+        {
+          "Slot": "Front_plate",
+          "Tpl": "656fa8d700d62bcd2e024084"
+        },
+        {
+          "Slot": "Back_plate",
+          "Tpl": "656fa8d700d62bcd2e024084"
+        },
+        {
+          "Slot": "Left_side_plate",
+          "Tpl": "6557458f83942d705f0c4962"
+        },
+        {
+          "Slot": "Right_side_plate",
+          "Tpl": "6557458f83942d705f0c4962"
         }
-      ]
+      ],
+      "LoyaltyLevel": 3,
+      "IsArmor": true
     },
     {
       "RootTpl": "656fa8d700d62bcd2e024084",
-      "Attachments": []
+      "Attachments": [],
+      "LoyaltyLevel": 3,
+      "IsArmor": true
     },
     {
       "RootTpl": "656fa99800d62bcd2e024088",
-      "Attachments": []
+      "Attachments": [],
+      "LoyaltyLevel": 3,
+      "IsArmor": true
     },
     {
       "RootTpl": "656fae5f7c2d57afe200c0d7",
-      "Attachments": []
+      "Attachments": [],
+      "LoyaltyLevel": 3,
+      "IsArmor": true
     },
     {
       "RootTpl": "656faf0ca0dce000a2020f77",
-      "Attachments": []
+      "Attachments": [],
+      "LoyaltyLevel": 3,
+      "IsArmor": true
     },
     {
       "RootTpl": "64afdb577bb3bfe8fe03fd1d",
-      "Attachments": []
+      "Attachments": [],
+      "LoyaltyLevel": 3,
+      "IsArmor": true
     },
     {
       "RootTpl": "6557458f83942d705f0c4962",
-      "Attachments": []
+      "Attachments": [],
+      "LoyaltyLevel": 3,
+      "IsArmor": true
+    },
+    {
+      "RootTpl": "5c0e51be86f774598e797894",
+      "Attachments": [
+        {
+          "Slot": "Front_plate",
+          "Tpl": "656f603f94b480b8a500c0d6"
+        },
+        {
+          "Slot": "Back_plate",
+          "Tpl": "656efd66034e8e01c407f35c"
+        },
+        {
+          "Slot": "Soft_armor_front",
+          "Tpl": "654a8b0b0337d53f9102c2ae"
+        },
+        {
+          "Slot": "Soft_armor_back",
+          "Tpl": "654a8976f414fcea4004d78b"
+        },
+        {
+          "Slot": "Soft_armor_left",
+          "Tpl": "654a8b3df414fcea4004d78f"
+        },
+        {
+          "Slot": "soft_armor_right",
+          "Tpl": "654a8b80f414fcea4004d797"
+        },
+        {
+          "Slot": "Collar",
+          "Tpl": "654a8ae00337d53f9102c2aa"
+        },
+        {
+          "Slot": "Groin",
+          "Tpl": "654a8bc5f414fcea4004d79b"
+        }
+      ],
+      "LoyaltyLevel": 2,
+      "IsArmor": true
+    },
+    {
+      "RootTpl": "5d5d646386f7742797261fd9",
+      "Attachments": [
+        {
+          "Slot": "Soft_armor_front",
+          "Tpl": "65764e1e2bc38ef78e076489"
+        },
+        {
+          "Slot": "Soft_armor_back",
+          "Tpl": "65764fae2bc38ef78e07648d"
+        },
+        {
+          "Slot": "Groin",
+          "Tpl": "6576504b526e320fbe035783"
+        },
+        {
+          "Slot": "Groin_back",
+          "Tpl": "6576500f526e320fbe03577f"
+        }
+      ],
+      "LoyaltyLevel": 2,
+      "IsArmor": true
+    },
+    {
+      "RootTpl": "5c0e722886f7740458316a57",
+      "Attachments": [
+        {
+          "Slot": "Front_plate",
+          "Tpl": "656fa0fb498d1b7e3e071d9c"
+        },
+        {
+          "Slot": "Back_plate",
+          "Tpl": "656fa0fb498d1b7e3e071d9c"
+        },
+        {
+          "Slot": "Left_side_plate",
+          "Tpl": "6557458f83942d705f0c4962"
+        },
+        {
+          "Slot": "Right_side_plate",
+          "Tpl": "6557458f83942d705f0c4962"
+        },
+        {
+          "Slot": "Soft_armor_front",
+          "Tpl": "65730c0e292ecadbfa09ad49"
+        },
+        {
+          "Slot": "Soft_armor_back",
+          "Tpl": "65730c2213a2f660f60bea96"
+        },
+        {
+          "Slot": "Soft_armor_left",
+          "Tpl": "65730c2b292ecadbfa09ad50"
+        },
+        {
+          "Slot": "soft_armor_right",
+          "Tpl": "65730c35292ecadbfa09ad54"
+        }
+      ],
+      "LoyaltyLevel": 3,
+      "IsArmor": true
+    },
+    {
+      "RootTpl": "5c0e625a86f7742d77340f62",
+      "Attachments": [
+        {
+          "Slot": "Front_plate",
+          "Tpl": "656f63c027aed95beb08f62c"
+        },
+        {
+          "Slot": "Back_plate",
+          "Tpl": "656fa99800d62bcd2e024088"
+        },
+        {
+          "Slot": "Left_side_plate",
+          "Tpl": "64afdb577bb3bfe8fe03fd1d"
+        },
+        {
+          "Slot": "Right_side_plate",
+          "Tpl": "64afdb577bb3bfe8fe03fd1d"
+        },
+        {
+          "Slot": "Soft_armor_front",
+          "Tpl": "65764275d8537eb26a0355e9"
+        },
+        {
+          "Slot": "Soft_armor_back",
+          "Tpl": "657642b0e6d5dd75f40688a5"
+        },
+        {
+          "Slot": "Soft_armor_left",
+          "Tpl": "6576434820cc24d17102b148"
+        },
+        {
+          "Slot": "soft_armor_right",
+          "Tpl": "657643732bc38ef78e076477"
+        },
+        {
+          "Slot": "Collar",
+          "Tpl": "657643a220cc24d17102b14c"
+        }
+      ],
+      "LoyaltyLevel": 4,
+      "IsArmor": true
+    },
+    {
+      "RootTpl": "628d0618d1ba6e4fa07ce5a4",
+      "Attachments": [
+        {
+          "Slot": "Front_plate",
+          "Tpl": "656f66b5c6baea13cd07e108"
+        },
+        {
+          "Slot": "Back_plate",
+          "Tpl": "657b28d25f444d6dff0c6c77"
+        },
+        {
+          "Slot": "Left_side_plate",
+          "Tpl": "654a4f8bc721968a4404ef18"
+        },
+        {
+          "Slot": "Right_side_plate",
+          "Tpl": "654a4f8bc721968a4404ef18"
+        },
+        {
+          "Slot": "Soft_armor_front",
+          "Tpl": "657322988c1cc6dcd9098b2d"
+        },
+        {
+          "Slot": "Soft_armor_back",
+          "Tpl": "657322a4cea9255e21023651"
+        },
+        {
+          "Slot": "Soft_armor_left",
+          "Tpl": "657322acd9d89ff7ac0d961b"
+        },
+        {
+          "Slot": "soft_armor_right",
+          "Tpl": "657322b7d9d89ff7ac0d961f"
+        }
+      ],
+      "LoyaltyLevel": 4,
+      "IsArmor": true
     }
   ],
   "WeaponPresets": {
@@ -3517,7 +4026,7 @@
       },
       {
         "_id": "68374df46c6e1172e00ab4ac",
-        "_tpl": "5c6175362e221600133e3b94",
+        "_tpl": "5a01c29586f77474660c694c",
         "slotId": "mod_magazine",
         "parentId": "68374df46c6e1172e00ab4aa",
         "upd": {
@@ -3862,143 +4371,6 @@
           "SpawnedInSession": true
         },
         "parentId": "68374f026c6e1172e00b1928"
-      }
-    ],
-    "Gunsmith 25": [
-      {
-        "_id": "68374fbd6c6e1172e00b532f",
-        "_tpl": "64ca3d3954fc657e230529cc",
-        "parentId": "hideout",
-        "slotId": "hideout",
-        "BackgroundColor": "yellow",
-        "upd": {
-          "UnlimitedCount": true,
-          "SpawnedInSession": true
-        }
-      },
-      {
-        "_id": "68374fbd6c6e1172e00b5330",
-        "_tpl": "5947f92f86f77427344a76b1",
-        "slotId": "mod_pistolgrip",
-        "parentId": "68374fbd6c6e1172e00b532f",
-        "upd": {
-          "SpawnedInSession": true
-        }
-      },
-      {
-        "_id": "68374fbd6c6e1172e00b5331",
-        "_tpl": "646372518610c40fc20204e8",
-        "slotId": "mod_magazine",
-        "parentId": "68374fbd6c6e1172e00b532f",
-        "upd": {
-          "SpawnedInSession": true
-        }
-      },
-      {
-        "_id": "68374fbd6c6e1172e00b5332",
-        "_tpl": "6492d7847363b8a52206bc52",
-        "slotId": "mod_stock",
-        "parentId": "68374fbd6c6e1172e00b532f",
-        "upd": {
-          "SpawnedInSession": true
-        }
-      },
-      {
-        "_id": "68374fbd6c6e1172e00b5333",
-        "_tpl": "646371faf2404ab67905c8e9",
-        "slotId": "mod_barrel",
-        "parentId": "68374fbd6c6e1172e00b532f",
-        "upd": {
-          "SpawnedInSession": true
-        }
-      },
-      {
-        "_id": "68374fbd6c6e1172e00b5334",
-        "_tpl": "6491c6f6ef312a876705191b",
-        "slotId": "mod_handguard",
-        "parentId": "68374fbd6c6e1172e00b532f",
-        "upd": {
-          "SpawnedInSession": true
-        }
-      },
-      {
-        "_id": "68374fbd6c6e1172e00b5335",
-        "_tpl": "6492fb8253acae0af00a29b6",
-        "slotId": "mod_sight_rear",
-        "upd": {
-          "Sight": {
-            "ScopesCurrentCalibPointIndexes": [0],
-            "ScopesSelectedModes": [0],
-            "SelectedScope": 0,
-            "ScopeZoomValue": 0
-          },
-          "SpawnedInSession": true
-        },
-        "parentId": "68374fbd6c6e1172e00b532f"
-      },
-      {
-        "_id": "68374fbd6c6e1172e00b5336",
-        "_tpl": "5cf638cbd7f00c06595bc936",
-        "slotId": "mod_scope",
-        "upd": {
-          "Sight": {
-            "ScopesCurrentCalibPointIndexes": [0],
-            "ScopesSelectedModes": [0],
-            "SelectedScope": 0,
-            "ScopeZoomValue": 0
-          },
-          "SpawnedInSession": true
-        },
-        "parentId": "68374fbd6c6e1172e00b532f"
-      },
-      {
-        "_id": "68374fbd6c6e1172e00b5337",
-        "_tpl": "5a0c59791526d8dba737bba7",
-        "slotId": "mod_stock_000",
-        "parentId": "68374fbd6c6e1172e00b5332",
-        "upd": {
-          "SpawnedInSession": true
-        }
-      },
-      {
-        "_id": "68374fbd6c6e1172e00b5338",
-        "_tpl": "5649ad3f4bdc2df8348b4585",
-        "slotId": "mod_pistolgrip_000",
-        "parentId": "68374fbd6c6e1172e00b5332",
-        "upd": {
-          "SpawnedInSession": true
-        }
-      },
-      {
-        "_id": "68374fbd6c6e1172e00b5339",
-        "_tpl": "6492ef63cfcf7c89e701abf1",
-        "slotId": "mod_muzzle",
-        "parentId": "68374fbd6c6e1172e00b5333",
-        "upd": {
-          "SpawnedInSession": true
-        }
-      },
-      {
-        "_id": "68374fbd6c6e1172e00b533a",
-        "_tpl": "5cc9c20cd7f00c001336c65d",
-        "slotId": "mod_tactical_000",
-        "upd": {
-          "Light": {
-            "IsActive": true,
-            "SelectedMode": 0
-          },
-          "SpawnedInSession": true
-        },
-        "parentId": "68374fbd6c6e1172e00b5334"
-      },
-      {
-        "_id": "68374fbd6c6e1172e00b533b",
-        "_tpl": "5cf639aad7f00c065703d455",
-        "slotId": "mod_tactical",
-        "parentId": "68374fbd6c6e1172e00b5336",
-        "upd": {
-          "SpawnedInSession": true
-        }
       }
     ],
     "Gunsmith Friend 01 p2": [
@@ -4966,133 +5338,6 @@
           "SpawnedInSession": true
         },
         "parentId": "6856a4a22b31f3393004fadf"
-      }
-    ],
-    "Test Drive 4": [
-      {
-        "_id": "6856a52b2b31f339300517ea",
-        "_tpl": "65268d8ecb944ff1e90ea385",
-        "upd": {
-          "SpawnedInSession": true,
-          "Repairable": {
-            "MaxDurability": 100,
-            "Durability": 100
-          },
-          "FireMode": {
-            "FireMode": "fullauto"
-          }
-        }
-      },
-      {
-        "_id": "6856a52b2b31f339300517eb",
-        "_tpl": "6513f0a194c72326990a3868",
-        "slotId": "mod_magazine",
-        "upd": {
-          "SpawnedInSession": true
-        },
-        "parentId": "6856a52b2b31f339300517ea"
-      },
-      {
-        "_id": "6856a52b2b31f339300517ec",
-        "_tpl": "6513f1798cb24472490ee331",
-        "slotId": "mod_stock",
-        "upd": {
-          "SpawnedInSession": true
-        },
-        "parentId": "6856a52b2b31f339300517ea"
-      },
-      {
-        "_id": "6856a52b2b31f339300517ed",
-        "_tpl": "6513eff1e06849f06c0957d4",
-        "slotId": "mod_barrel",
-        "upd": {
-          "SpawnedInSession": true
-        },
-        "parentId": "6856a52b2b31f339300517ea"
-      },
-      {
-        "_id": "6856a52b2b31f339300517ee",
-        "_tpl": "6513f05a94c72326990a3866",
-        "slotId": "mod_handguard",
-        "upd": {
-          "SpawnedInSession": true
-        },
-        "parentId": "6856a52b2b31f339300517ea"
-      },
-      {
-        "_id": "6856a52b2b31f339300517ef",
-        "_tpl": "6513f153e63f29908d0ffaba",
-        "slotId": "mod_sight_rear",
-        "upd": {
-          "SpawnedInSession": true,
-          "Sight": {
-            "ScopesCurrentCalibPointIndexes": [0],
-            "ScopesSelectedModes": [0],
-            "SelectedScope": 0,
-            "ScopeZoomValue": 0
-          }
-        },
-        "parentId": "6856a52b2b31f339300517ea"
-      },
-      {
-        "_id": "6856a52b2b31f339300517f0",
-        "_tpl": "618a75c9a3884f56c957ca1b",
-        "slotId": "mod_scope",
-        "upd": {
-          "SpawnedInSession": true
-        },
-        "parentId": "6856a52b2b31f339300517ea"
-      },
-      {
-        "_id": "6856a52b2b31f339300517f1",
-        "_tpl": "6513f13a8cb24472490ee32f",
-        "slotId": "mod_pistolgrip",
-        "upd": {
-          "SpawnedInSession": true
-        },
-        "parentId": "6856a52b2b31f339300517ec"
-      },
-      {
-        "_id": "6856a52b2b31f339300517f2",
-        "_tpl": "6513f037e06849f06c0957d7",
-        "slotId": "mod_bipod",
-        "upd": {
-          "SpawnedInSession": true
-        },
-        "parentId": "6856a52b2b31f339300517ed"
-      },
-      {
-        "_id": "6856a52b2b31f339300517f3",
-        "_tpl": "6513f0f5e63f29908d0ffab8",
-        "slotId": "mod_muzzle",
-        "upd": {
-          "SpawnedInSession": true
-        },
-        "parentId": "6856a52b2b31f339300517ed"
-      },
-      {
-        "_id": "6856a52b2b31f339300517f4",
-        "_tpl": "618a75f0bd321d49084cd399",
-        "slotId": "mod_scope",
-        "upd": {
-          "SpawnedInSession": true,
-          "Sight": {
-            "ScopesCurrentCalibPointIndexes": [0],
-            "ScopesSelectedModes": [0],
-            "SelectedScope": 0,
-            "ScopeZoomValue": 0
-          }
-        },
-        "parentId": "6856a52b2b31f339300517f0"
-      },
-      {
-        "_id": "6856a52b2b31f339300517f5",
-        "_tpl": "618a760e526131765025aae3",
-        "slotId": "mod_tactical",
-        "upd": {
-          "SpawnedInSession": true
-        },
-        "parentId": "6856a52b2b31f339300517f4"
       }
     ],
     "Test Drive 5": [

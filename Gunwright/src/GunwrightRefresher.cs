@@ -37,6 +37,7 @@ public class GunwrightRefresher(
     private MongoId? _traderId;
     private long _lastPurchaseUnixMs;
     private PresetConfig? _config;
+    private GunwrightCatalog? _catalog;
 
     public void SetTraderId(MongoId traderId)
     {
@@ -129,6 +130,18 @@ public class GunwrightRefresher(
         return _config;
     }
 
+    private GunwrightCatalog? GetCatalog()
+    {
+        if (_catalog is not null)
+        {
+            return _catalog;
+        }
+
+        var pathToMod = modHelper.GetAbsolutePathToModFolder(Assembly.GetExecutingAssembly());
+        _catalog = modHelper.GetJsonDataFromFile<GunwrightCatalog>(pathToMod, "db/catalog.json");
+        return _catalog;
+    }
+
     /// <summary>
     /// Builds a complete new assort off to the side, then swaps it in with a single
     /// reference assignment so readers never see an empty or half-filled assort.
@@ -142,6 +155,7 @@ public class GunwrightRefresher(
         }
 
         var config = GetConfig();
+        var catalog = GetCatalog();
         var priceCalculator = new PresetPriceCalculator(itemHelper, config?.PriceConfig);
 
         var staging = new Trader
@@ -158,9 +172,29 @@ public class GunwrightRefresher(
         };
 
         var total = PopulateWeaponBuilds(staging, priceCalculator)
-                    + PopulateStaticPresets(staging, config?.GearPresets, priceCalculator, "gear presets")
-                    + PopulateStaticPresets(staging, config?.ArmorPresets, priceCalculator, "armor presets")
-                    + PopulateGunsmithPresets(staging, config?.WeaponPresets, priceCalculator);
+                    + PopulateStaticPresets(
+                        staging,
+                        config?.GearPresets,
+                        priceCalculator,
+                        "gear presets",
+                        includeArmorOffers: config?.EnableArmorOffers != false)
+                    + (config?.EnableArmorOffers == false
+                        ? 0
+                        : PopulateStaticPresets(staging, config?.ArmorPresets, priceCalculator, "armor presets"))
+                    + PopulateGunsmithPresets(
+                        staging,
+                        config?.WeaponPresets,
+                        priceCalculator,
+                        useGunsmithTaskLoyalty: true)
+                    + PopulateGunsmithPresets(staging, catalog?.CustomWeaponPresets, priceCalculator)
+                    + PopulateGunsmithPresets(staging, catalog?.LowTierWeaponPresets, priceCalculator, loyaltyLevel: 2)
+                    + PopulateGunsmithPresets(staging, catalog?.MediumTierWeaponPresets, priceCalculator, loyaltyLevel: 3)
+                    + PopulateGunsmithPresets(staging, catalog?.TopTierWeaponPresets, priceCalculator, loyaltyLevel: 4)
+                    + PopulateAmmoPresets(
+                        staging,
+                        catalog?.AmmoPresets,
+                        priceCalculator,
+                        includeHighTierAmmo: config?.EnableHighTierAmmoOffers != false);
 
         // Only swap if we actually built something, so a config error never leaves the trader empty
         if (total > 0)
@@ -227,7 +261,8 @@ public class GunwrightRefresher(
         Trader staging,
         List<MatchedSet>? sets,
         PresetPriceCalculator priceCalculator,
-        string label)
+        string label,
+        bool includeArmorOffers = true)
     {
         if (sets is null or { Count: 0 })
         {
@@ -240,6 +275,11 @@ public class GunwrightRefresher(
 
         foreach (var set in sets)
         {
+            if (!includeArmorOffers && set?.IsArmor == true)
+            {
+                continue;
+            }
+
             if (set is null || string.IsNullOrWhiteSpace(set.RootTpl))
             {
                 logger.Warning($"[Gunwright]: Skipping {label} entry - null or missing RootTpl");
@@ -305,10 +345,10 @@ public class GunwrightRefresher(
                 continue;
             }
 
-            if (AddToAssort(staging, items, rootId, price.Amount))
+            if (AddToAssort(staging, items, rootId, price.Amount, set.LoyaltyLevel))
             {
                 logger.Debug(
-                    $"[Gunwright]: Added {label} '{set.RootTpl}' (price: {price.Amount}₽ [{price.RarityName}], {items.Count} items)");
+                    $"[Gunwright]: Added {label} '{set.RootTpl}' (LL{set.LoyaltyLevel}, price: {price.Amount}₽ [{price.RarityName}], {items.Count} items)");
                 added++;
             }
         }
@@ -319,7 +359,9 @@ public class GunwrightRefresher(
     private int PopulateGunsmithPresets(
         Trader staging,
         Dictionary<string, List<Item>>? presets,
-        PresetPriceCalculator priceCalculator)
+        PresetPriceCalculator priceCalculator,
+        int loyaltyLevel = 1,
+        bool useGunsmithTaskLoyalty = false)
     {
         if (presets is null or { Count: 0 })
         {
@@ -331,6 +373,10 @@ public class GunwrightRefresher(
 
         foreach (var (name, presetItems) in presets)
         {
+            var presetLoyaltyLevel = useGunsmithTaskLoyalty
+                ? GetGunsmithTaskLoyaltyLevel(name)
+                : loyaltyLevel;
+
             if (presetItems is not { Count: > 0 })
             {
                 logger.Warning($"[Gunwright]: Skipping weapon preset '{name}' - no items");
@@ -353,10 +399,143 @@ public class GunwrightRefresher(
                 continue;
             }
 
-            if (AddToAssort(staging, items!, rootId, price.Amount))
+            if (AddToAssort(staging, items!, rootId, price.Amount, presetLoyaltyLevel))
             {
                 logger.Debug(
-                    $"[Gunwright]: Added weapon preset '{name}' (price: {price.Amount}₽ [{price.RarityName}], {items!.Count} items)");
+                    $"[Gunwright]: Added weapon preset '{name}' (LL{presetLoyaltyLevel}, price: {price.Amount}₽ [{price.RarityName}], {items!.Count} items)");
+                added++;
+            }
+        }
+
+        return added;
+    }
+
+    private static int GetGunsmithTaskLoyaltyLevel(string presetName)
+    {
+        const string prefix = "Gunsmith ";
+        if (!presetName.StartsWith(prefix, StringComparison.OrdinalIgnoreCase))
+        {
+            return 3;
+        }
+
+        var taskName = presetName.AsSpan(prefix.Length);
+        var digitCount = 0;
+        while (digitCount < taskName.Length && char.IsDigit(taskName[digitCount]))
+        {
+            digitCount++;
+        }
+
+        if (digitCount == 0 || !int.TryParse(taskName[..digitCount], out var taskNumber))
+        {
+            return 3;
+        }
+
+        return taskNumber switch
+        {
+            >= 1 and <= 10 => 1,
+            >= 11 and <= 20 => 2,
+            _ => 3
+        };
+    }
+
+    private int PopulateAmmoPresets(
+        Trader staging,
+        AmmoPresetTiers? presets,
+        PresetPriceCalculator priceCalculator,
+        bool includeHighTierAmmo)
+    {
+        if (presets is null)
+        {
+            logger.Warning("[Gunwright]: ammo presets not found, skipping ammo offers");
+            return 0;
+        }
+
+        var added = 0;
+        var seenTemplates = new HashSet<MongoId>();
+        added += PopulateAmmoTier(staging, presets.Average, priceCalculator, seenTemplates,
+            loyaltyLevel: 2, stockCount: 999, buyRestrictionMax: null, unlimited: true);
+        if (includeHighTierAmmo)
+        {
+            added += PopulateAmmoTier(staging, presets.SecondBest, priceCalculator, seenTemplates,
+                loyaltyLevel: 3, stockCount: 500, buyRestrictionMax: 500, unlimited: false);
+            added += PopulateAmmoTier(staging, presets.Best, priceCalculator, seenTemplates,
+                loyaltyLevel: 4, stockCount: 300, buyRestrictionMax: 300, unlimited: false);
+        }
+        return added;
+    }
+
+    private int PopulateAmmoTier(
+        Trader staging,
+        List<string>? templates,
+        PresetPriceCalculator priceCalculator,
+        HashSet<MongoId> seenTemplates,
+        int loyaltyLevel,
+        int stockCount,
+        int? buyRestrictionMax,
+        bool unlimited)
+    {
+        if (templates is null or { Count: 0 })
+        {
+            return 0;
+        }
+
+        var added = 0;
+        foreach (var templateId in templates)
+        {
+            if (string.IsNullOrWhiteSpace(templateId) || !itemHelper.GetItem(templateId).Key)
+            {
+                logger.Warning($"[Gunwright]: Skipping ammo offer '{templateId}' - template not found");
+                continue;
+            }
+
+            var template = new MongoId(templateId);
+            if (!itemHelper.IsOfBaseclass(template, BaseClasses.AMMO))
+            {
+                logger.Warning($"[Gunwright]: Skipping ammo offer '{templateId}' - template is not ammunition");
+                continue;
+            }
+
+            if (!seenTemplates.Add(template))
+            {
+                logger.Warning($"[Gunwright]: Skipping duplicate ammo offer '{templateId}'");
+                continue;
+            }
+
+            var price = priceCalculator.Compute(new[] { template });
+            if (price.Amount <= 0)
+            {
+                logger.Warning($"[Gunwright]: Skipping ammo offer '{templateId}' - price is 0");
+                continue;
+            }
+
+            var offerId = StableId($"ammo|{templateId}");
+            var upd = new Upd
+            {
+                StackObjectsCount = stockCount,
+                UnlimitedCount = unlimited,
+                BuyRestrictionCurrent = 0
+            };
+            if (buyRestrictionMax.HasValue)
+            {
+                upd.BuyRestrictionMax = buyRestrictionMax.Value;
+            }
+
+            var items = new List<Item>
+            {
+                new()
+                {
+                    Id = offerId,
+                    Template = template,
+                    ParentId = TraderRootParentId,
+                    SlotId = TraderRootParentId,
+                    Upd = upd
+                }
+            };
+
+            if (AddToAssort(staging, items, offerId, price.Amount, loyaltyLevel))
+            {
+                logger.Debug(
+                    $"[Gunwright]: Added ammo '{templateId}' (LL{loyaltyLevel}, stock: {(unlimited ? "unlimited" : stockCount)}, price: {price.Amount}₽)");
                 added++;
             }
         }
@@ -381,7 +560,12 @@ public class GunwrightRefresher(
             .ToHashSet();
     }
 
-    private bool AddToAssort(Trader staging, List<Item> items, MongoId rootId, int price)
+    private bool AddToAssort(
+        Trader staging,
+        List<Item> items,
+        MongoId rootId,
+        int price,
+        int loyaltyLevel = 1)
     {
         if (staging.Assort.BarterScheme.ContainsKey(rootId))
         {
@@ -391,7 +575,7 @@ public class GunwrightRefresher(
 
         staging.Assort.Items.AddRange(items);
         staging.Assort.BarterScheme[rootId] = [[new() { Count = price, Template = Money.ROUBLES }]];
-        staging.Assort.LoyalLevelItems[rootId] = 1;
+        staging.Assort.LoyalLevelItems[rootId] = loyaltyLevel;
         return true;
     }
 
