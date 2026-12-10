@@ -19,9 +19,9 @@
 
   <ItemGroup>
     <None Include="config\**\*" CopyToOutputDirectory="Always"/>
-    <PackageReference Include="SPTushonka.Common" Version="4.1.5" />
-    <PackageReference Include="SPTushonka.DI" Version="4.1.5" />
-    <PackageReference Include="SPTushonka.Server.Core" Version="4.1.5" />
+    <PackageReference Include="SPTushonka.Common" Version="5.0.0-pre.202612092008" />
+    <PackageReference Include="SPTushonka.DI" Version="5.0.0-pre.202612092008" />
+    <PackageReference Include="SPTushonka.Server.Core" Version="5.0.0-pre.202612092008" />
   </ItemGroup>
 
   <Target Name="CreateReleaseZip"

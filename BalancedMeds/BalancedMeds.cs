@@ -7,6 +7,7 @@ using SPTarkov.Server.Core.Models.Common;
 using SPTarkov.Server.Core.Models.Eft.Common.Tables;
 using System.Text.Json.Nodes;
 using SPTarkov.Server.Core.Models.Spt.Tables;
+using SPTarkov.Server.Core.Models.Spt.Tables.Globals;
 
 namespace BalancedMeds;
 
@@ -17,7 +18,7 @@ public record ModMetadata : IModMetadata
     public string Author { get; init; } = "DeadW0Lf";
     public List<string>? Contributors { get; init; }
     public SemanticVersioning.Version Version { get; init; } = new("2.0.0");
-    public SemanticVersioning.Range SptVersion { get; init; } = new("~4.1.0");
+    public SemanticVersioning.Range SptVersion { get; init; } = new("~5.0.0");
     public List<string>? Incompatibilities { get; init; }
     public Dictionary<string, SemanticVersioning.Range>? ModDependencies { get; init; }
     public string? Url { get; init; } = "https://github.com/Niharkanta1/TarkovMods4.0";
@@ -30,7 +31,7 @@ public record ModMetadata : IModMetadata
 public class BalancedMeds(ISptLogger<BalancedMeds> logger, TemplateTable templateTable, GlobalTable globalTable) : IOnLoad
 {
     Dictionary<MongoId, TemplateItem> itemsDb = null!;
-    Dictionary<string, IEnumerable<Buff>> globalBuffs = null!;
+    Dictionary<string, List<StimulatorBuff>> globalBuffs = null!;
 
     public Task OnLoadAsync(CancellationToken cancellationToken)
     {
@@ -141,7 +142,7 @@ public class BalancedMeds(ISptLogger<BalancedMeds> logger, TemplateTable templat
     }
 
     private void UpdateStimulatorConfigData(JsonObject stimulatorConfig,
-        Dictionary<string, IEnumerable<Buff>> globalBuffs, Dictionary<MongoId, TemplateItem> itemsDb)
+        Dictionary<string, List<StimulatorBuff>> globalBuffs, Dictionary<MongoId, TemplateItem> itemsDb)
     {
         foreach (var entry in stimulatorConfig)
         {
@@ -167,15 +168,15 @@ public class BalancedMeds(ISptLogger<BalancedMeds> logger, TemplateTable templat
         }
     }
 
-    private IEnumerable<Buff> BuildBuffList(JsonArray buffArray)
+    private List<StimulatorBuff> BuildBuffList(JsonArray buffArray)
     {
-        List<Buff> list = [];
+        List<StimulatorBuff> list = [];
 
         foreach (JsonNode? node in buffArray)
         {
             JsonObject obj = node!.AsObject();
 
-            Buff buff = new()
+            StimulatorBuff buff = new()
             {
                 BuffType = (string)obj["BuffType"]!,
                 Chance = (float?)obj["Chance"] ?? 1,
@@ -200,7 +201,9 @@ public class BalancedMeds(ISptLogger<BalancedMeds> logger, TemplateTable templat
         JsonObject data = effectData[effectName]!.AsObject();
         if (data == null) return;
         //logger.Info($"[BalancedMeds] Applying Damage Effect: {(effectData != null ? effectData.ToJsonString() : "")} type: {effectName}");
-        if (data != null && effectDamage.TryGetValue(effectType, out EffectsDamageProperties effectProperties))
+        if (data != null && effectDamage != null &&
+            effectDamage.TryGetValue(effectType, out EffectsDamageProperties effectProperties) &&
+            effectProperties != null)
         {
             effectProperties.Delay = (double)data["delay"];
             effectProperties.Duration = (double)data["duration"];
@@ -221,7 +224,9 @@ public class BalancedMeds(ISptLogger<BalancedMeds> logger, TemplateTable templat
         JsonObject data = effectData[effectName]!.AsObject();
         if (data == null) return;
         //logger.Info($"[BalancedMeds] Applying Health Effect: {(effectData != null ? effectData.ToJsonString() : "")}  type: {effectName}");
-        if (data != null && effectHealth.TryGetValue(healthFactor, out EffectsHealthProperties effectProperties))
+        if (data != null && effectHealth != null &&
+            effectHealth.TryGetValue(healthFactor, out EffectsHealthProperties effectProperties) &&
+            effectProperties != null)
         {
             effectProperties.Value = (double)data["value"];
         }

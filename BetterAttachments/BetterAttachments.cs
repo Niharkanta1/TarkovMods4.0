@@ -18,7 +18,7 @@ public record ModMetadata : IModMetadata
     public List<string>? Contributors { get; init; }
     public SemanticVersioning.Version Version { get; init; } =
         new(typeof(BetterAttachments).Assembly.GetName().Version!.ToString(3));
-    public SemanticVersioning.Range SptVersion { get; init; } = new("~4.1.0");
+    public SemanticVersioning.Range SptVersion { get; init; } = new("~5.0.0");
     public List<string>? Incompatibilities { get; init; }
     public Dictionary<string, SemanticVersioning.Range>? ModDependencies { get; init; }
     public string? Url { get; init; } = "https://github.com/Niharkanta1/TarkovMods4.0";
@@ -43,6 +43,10 @@ public class BetterAttachments(ISptLogger<BetterAttachments> logger, TemplateTab
     Boolean betterStocks = true;
     Boolean betterPistolGrips = true;
     Boolean betterHandGuards = true;
+    Boolean betterMagazines = true;
+    double magazineErgonomicsImprovementPercent = 50;
+    double magazineLoadUnloadSpeedImprovementPercent = 50;
+    double magazineCheckTimeImprovementPercent = 50;
 
     HashSet<MongoId> sightTypes = [
         BaseClasses.IRON_SIGHT,
@@ -81,7 +85,53 @@ public class BetterAttachments(ISptLogger<BetterAttachments> logger, TemplateTab
         betterStocks = config["betterStocks"]!.GetValue<bool>();
         betterPistolGrips = config["betterPistolGrips"]!.GetValue<bool>();
         betterHandGuards = config["betterHandGuards"]!.GetValue<bool>();
-        double missingAttachmentImprovementPercent =
+        if (config["betterMagazines"] is JsonNode betterMagazinesNode)
+        {
+            betterMagazines = betterMagazinesNode.GetValue<bool>();
+        }
+
+        double legacyMagazineImprovementPercent = 50;
+        if (config["magazineImprovementPercent"] is JsonNode legacyMagazineImprovementNode)
+        {
+            legacyMagazineImprovementPercent = legacyMagazineImprovementNode.GetValue<double>();
+        }
+
+        if (config["magazineErgonomicsImprovementPercent"] is JsonNode magazineErgonomicsNode)
+        {
+            magazineErgonomicsImprovementPercent = magazineErgonomicsNode.GetValue<double>();
+        }
+        else
+        {
+            magazineErgonomicsImprovementPercent = legacyMagazineImprovementPercent;
+        }
+        if (config["magazineLoadUnloadSpeedImprovementPercent"] is JsonNode magazineLoadUnloadSpeedNode)
+        {
+            magazineLoadUnloadSpeedImprovementPercent = magazineLoadUnloadSpeedNode.GetValue<double>();
+        }
+        else
+        {
+            magazineLoadUnloadSpeedImprovementPercent = legacyMagazineImprovementPercent;
+        }
+        if (config["magazineCheckTimeImprovementPercent"] is JsonNode magazineCheckTimeNode)
+        {
+            magazineCheckTimeImprovementPercent = magazineCheckTimeNode.GetValue<double>();
+        }
+        else
+        {
+            magazineCheckTimeImprovementPercent = legacyMagazineImprovementPercent;
+        }
+
+        ValidatePercentageSetting(
+            "magazineErgonomicsImprovementPercent",
+            magazineErgonomicsImprovementPercent);
+        ValidatePercentageSetting(
+            "magazineLoadUnloadSpeedImprovementPercent",
+            magazineLoadUnloadSpeedImprovementPercent);
+        ValidatePercentageSetting(
+            "magazineCheckTimeImprovementPercent",
+            magazineCheckTimeImprovementPercent);
+
+        var missingAttachmentImprovementPercent =
             config["missingAttachmentImprovementPercent"]!.GetValue<double>();
         if (missingAttachmentImprovementPercent is < 0 or > 100)
         {
@@ -187,6 +237,41 @@ public class BetterAttachments(ISptLogger<BetterAttachments> logger, TemplateTab
             }
         }
 
+        var magazineCount = 0;
+        if (betterMagazines &&
+            (magazineErgonomicsImprovementPercent > 0 ||
+             magazineLoadUnloadSpeedImprovementPercent > 0 ||
+             magazineCheckTimeImprovementPercent > 0))
+        {
+            foreach (var (itemId, item) in itemsDb)
+            {
+                if (!item.Parent.Equals(BaseClasses.MAGAZINE) ||
+                    attachmentConfig.ContainsKey(itemId.ToString()))
+                {
+                    continue;
+                }
+
+                TemplateItemProperties itemProps = item.Properties;
+                if (magazineErgonomicsImprovementPercent > 0)
+                {
+                    itemProps.Ergonomics = ApplyPercentageImprovement(
+                        itemProps.Ergonomics,
+                        magazineErgonomicsImprovementPercent,
+                        isRecoil: false);
+                }
+                if (magazineLoadUnloadSpeedImprovementPercent > 0)
+                {
+                    itemProps.LoadUnloadModifier -= (int)(itemProps.LoadUnloadModifier * (magazineLoadUnloadSpeedImprovementPercent / 100.0));
+                }
+
+                if (magazineCheckTimeImprovementPercent > 0)
+                {
+                    itemProps.CheckTimeModifier -= (int)(itemProps.CheckTimeModifier * (magazineCheckTimeImprovementPercent / 100.0));
+                }
+                magazineCount++;
+            }
+        }
+
         var fallbackCount = 0;
         if (missingAttachmentImprovementPercent > 0)
         {
@@ -219,6 +304,7 @@ public class BetterAttachments(ISptLogger<BetterAttachments> logger, TemplateTab
         }
 
         logger.Info($"[BetterAttachments] Updated {count} attachments...");
+        logger.Info($"[BetterAttachments] Improved {magazineCount} magazines.");
         logger.Info($"[BetterAttachments] Processed {fallbackCount} eligible unlisted attachments.");
         logger.LogWithColor("[BetterAttachments] Loading BalancedMeds Mod Completed.", Spectre.Console.Color.Green);
         return Task.CompletedTask;
@@ -266,6 +352,15 @@ public class BetterAttachments(ISptLogger<BetterAttachments> logger, TemplateTab
 
         double adjustment = Math.Abs(value.Value) * percentage / 100;
         return isRecoil ? value.Value - adjustment : value.Value + adjustment;
+    }
+
+    private static void ValidatePercentageSetting(string settingName, double value)
+    {
+        if (value is < 0 or > 100)
+        {
+            throw new InvalidDataException(
+                $"[BetterAttachments] {settingName} must be between 0 and 100.");
+        }
     }
 
     private void UpdateRecoil(JsonObject attachmentData, TemplateItemProperties itemProps, bool recoilEnabled)
