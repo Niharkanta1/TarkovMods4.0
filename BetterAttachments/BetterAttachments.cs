@@ -124,12 +124,6 @@ public class BetterAttachments(ISptLogger<BetterAttachments> logger, TemplateTab
                     UpdateRecoil(attachmentData, itemProps, betterMuzzleRecoil);
                 }
 
-                if (betterMuzzles && parentId.Equals(BaseClasses.FLASH_HIDER))
-                {
-                    UpdateErgonomics(attachmentData, itemProps);
-                    UpdateRecoil(attachmentData, itemProps, betterMuzzleRecoil);
-                }
-
                 // Silencers
                 if (parentId.Equals(BaseClasses.SILENCER))
                 {
@@ -168,21 +162,21 @@ public class BetterAttachments(ISptLogger<BetterAttachments> logger, TemplateTab
                 if (betterStocks && parentId.Equals(BaseClasses.STOCK))
                 {
                     UpdateErgonomics(attachmentData, itemProps);
-                    UpdateRecoil(attachmentData, itemProps, betterMuzzleRecoil);
+                    UpdateRecoil(attachmentData, itemProps, betterStocks);
                 }
 
                 // Hand Guards
                 if (betterHandGuards && parentId.Equals(BaseClasses.HANDGUARD))
                 {
                     UpdateErgonomics(attachmentData, itemProps);
-                    UpdateRecoil(attachmentData, itemProps, betterMuzzleRecoil);
+                    UpdateRecoil(attachmentData, itemProps, betterHandGuards);
                 }
 
                 // Pistol Grips
                 if (betterPistolGrips && parentId.Equals(BaseClasses.PISTOL_GRIP))
                 {
                     UpdateErgonomics(attachmentData, itemProps);
-                    UpdateRecoil(attachmentData, itemProps, betterMuzzleRecoil);
+                    UpdateRecoil(attachmentData, itemProps, betterPistolGrips);
                 }
             }
         }
@@ -229,7 +223,7 @@ public class BetterAttachments(ISptLogger<BetterAttachments> logger, TemplateTab
         out bool improveErgonomics,
         out bool improveRecoil)
     {
-        bool isMuzzle = muzzleTypes.Contains(parentId) || parentId.Equals(BaseClasses.FLASH_HIDER);
+        bool isMuzzle = muzzleTypes.Contains(parentId);
         bool isStock = parentId.Equals(BaseClasses.STOCK);
         bool isHandGuard = parentId.Equals(BaseClasses.HANDGUARD);
         bool isPistolGrip = parentId.Equals(BaseClasses.PISTOL_GRIP);
@@ -250,9 +244,9 @@ public class BetterAttachments(ISptLogger<BetterAttachments> logger, TemplateTab
             (isForegrip && betterForegrips) ||
             (isMuzzle && betterMuzzles && betterMuzzleRecoil) ||
             (isSilencer && betterSuppressorRecoil) ||
-            ((isStock && betterStocks) ||
-             (isHandGuard && betterHandGuards) ||
-             (isPistolGrip && betterPistolGrips)) && betterMuzzleRecoil;
+            (isStock && betterStocks) ||
+            (isHandGuard && betterHandGuards) ||
+            (isPistolGrip && betterPistolGrips);
 
         return improveErgonomics || improveRecoil;
     }
