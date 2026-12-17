@@ -55,6 +55,8 @@ Armor and helmet offers are tiered as well. LL2 adds 6B13 and 6B3TM-01M armor pl
 
 `EnableArmorOffers` and `EnableHighTierAmmoOffers` in `db/config.json` let you tune the assort independently. Set `EnableArmorOffers` to `false` to hide armor and helmet offers while keeping non-armor headsets; when ammo is enabled, set `EnableHighTierAmmoOffers` to `false` to hide LL3 second-best and LL4 best ammo while retaining LL2 average ammo. Both settings default to `true`.
 
+Gunwright's trader repair service is enabled in `Base.repair`. It uses roubles with a `currency_coefficient` of `0.5` and a `quality` of `0.99`. SPT uses `quality` as a multiplier for durability loss during repair, not as the percentage of condition restored.
+
 ## Pricing
 
 `PriceConfig` in `db/config.json` controls the multiplier applied on top of each preset's raw value:

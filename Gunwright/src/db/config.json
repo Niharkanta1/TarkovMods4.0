@@ -114,12 +114,13 @@
     "nextResupply": 0,
     "nickname": "Gunwright",
     "repair": {
-      "availability": false,
+      "availability": true,
       "currency": "5449016a4bdc2d6f028b456f",
-      "currency_coefficient": 1,
+      "currency_coefficient": 0.5,
       "excluded_category": [],
       "excluded_id_list": [],
-      "quality": "0"
+      "price_rate": 0,
+      "quality": "0.99"
     },
     "sell_category": [],
     "sell_modifier_for_prohibited_items": 0,
