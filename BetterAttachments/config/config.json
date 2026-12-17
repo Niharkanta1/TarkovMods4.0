@@ -10,6 +10,10 @@
 	"betterStocks": true,
 	"betterPistolGrips": true,
 	"betterHandGuards": true,
+	"betterMagazines": true,
+	"magazineErgonomicsImprovementPercent": 50,
+	"magazineLoadUnloadSpeedImprovementPercent": 50,
+	"magazineCheckTimeImprovementPercent": 50,
 	"missingAttachmentImprovementPercent": 10,
 	"value": {
 		"558032614bdc2de7118b4585": {
