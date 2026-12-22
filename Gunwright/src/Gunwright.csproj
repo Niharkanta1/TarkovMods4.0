@@ -8,16 +8,16 @@
 		<AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
 
 		<!-- Mod Version -->
-		<ModVersion>1.1.1</ModVersion>
+		<ModVersion>2.0.0</ModVersion>
 
 		<OutputPath>$(SolutionDir)Build\$(Configuration)\SPT_Runtime\user\mods\$(MSBuildProjectName)\</OutputPath>
 		<IntermediateOutputPath>$(SolutionDir)\Build\Intermediate\$(MSBuildProjectName)\$(Configuration)\</IntermediateOutputPath>
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="SPTushonka.Common" Version="5.0.0-pre.202612092008" />
-		<PackageReference Include="SPTushonka.DI" Version="5.0.0-pre.202612092008" />
-		<PackageReference Include="SPTushonka.Server.Core" Version="5.0.0-pre.202612092008" />
+		<PackageReference Include="SPTushonka.Common" Version="5.0.0" />
+		<PackageReference Include="SPTushonka.DI" Version="5.0.0" />
+		<PackageReference Include="SPTushonka.Server.Core" Version="5.0.0" />
 	</ItemGroup>
 
 	<ItemGroup>
