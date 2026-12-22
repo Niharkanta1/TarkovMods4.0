@@ -76,7 +76,7 @@ public class GunwrightRegistration(
         AddTraderToLocales(
             traderBase,
             "Gunwright",
-            "Sells weapon presets built and saved in your stash.");
+            "Sells custom weapon builds and ammunition.");
 
         // Activate the refresher: the router and the 30s timer do nothing until this is set
         refresher.SetTraderId(traderBase.Id);

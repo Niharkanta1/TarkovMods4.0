@@ -1,0 +1,206 @@
+{
+  "disableAmmo": true,
+  "CustomWeaponPresets": {},
+  "CrateOffers": [
+    {
+      "Name": "Locked equipment crate (Common)",
+      "LoyaltyLevel": 1,
+      "Price": 250000,
+      "Templates": [
+        "66588b514de4820934746dc6"
+      ]
+    },
+    {
+      "Name": "Locked equipment crate (BattlePass 0)",
+      "LoyaltyLevel": 3,
+      "Price": 350000,
+      "Templates": [
+        "67cad1ec19b006e9e50f44d6"
+      ]
+    },
+    {
+      "Name": "Locked equipment crate (Epic)",
+      "LoyaltyLevel": 4,
+      "Price": 350000,
+      "Templates": [
+        "6658285190486915542256c4"
+      ]
+    },
+    {
+      "Name": "Locked equipment crate (Rare)",
+      "LoyaltyLevel": 2,
+      "Price": 300000,
+      "Templates": [
+        "66571bf06a723f7f005a0619"
+      ]
+    },
+    {
+      "Name": "Locked supply crate (Common)",
+      "LoyaltyLevel": 2,
+      "Price": 200000,
+      "Templates": [
+        "66588ba291f6e93c4c06efef"
+      ]
+    },
+    {
+      "Name": "Plastic Gear Crate",
+      "LoyaltyLevel": 2,
+      "Price": 250000,
+      "Templates": [
+        "6a3940136b6da6d9e409f397",
+        "6a393eb48454de17830a2e06",
+        "6a393f7705ea1606a30c4eb8",
+        "6a392584823c43df2b0a7a2a",
+        "6a392a4005ea1606a30c4eac",
+        "6a392ba9c338768a040044a9",
+        "6a392c429bd2051ce5035e4d",
+        "6a392cd0a762b13f4504d861",
+        "6a392dd1a762b13f4504d867"
+      ]
+    },
+    {
+      "Name": "Black Division Gear Crate",
+      "LoyaltyLevel": 4,
+      "Price": 450000,
+      "Templates": [
+        "6a3567f687d90a0deb066c1b",
+        "6a4fa628b4831242f306e8cd"
+      ]
+    },
+    {
+      "Name": "Wooden Gear Crate",
+      "LoyaltyLevel": 3,
+      "Price": 350000,
+      "Templates": [
+        "6a15af4c0362c85e4a058e06",
+        "6a15add404515c87fd0656cd",
+        "6a15b09123501e13eb018e71",
+        "6a15aa58f5fb928cb60b41d9",
+        "6a15ae0f0362c85e4a058dff",
+        "6a15ad908daf6b1a850fa222",
+        "6a15af7604515c87fd0656d5",
+        "6a15b04b816d808b87018fca",
+        "6a144084b2b53cd4130fd5ee",
+        "6a15aee19da028489f0f46a8",
+        "6a15b07017b1c2a2ef025d73",
+        "6a15ae56c32e3ce659049ab2",
+        "6a15aa0d816d808b87018fba",
+        "6a15afa4f5fb928cb60b41e6",
+        "6a15aff417b1c2a2ef025d6e",
+        "6a15aeacf5fb928cb60b41e1",
+        "6a15b0be081d9789d702287c",
+        "6a15ae38656ef6e01c0171ca"
+      ]
+    }
+  ],
+  "AmmoPresets": {
+    "Best": [
+      "5c0d5e4486f77478390952fe",
+      "601949593ae8f707c4608daa",
+      "6a42662fcb506840dd053827",
+      "601aa3d2b2bcb34913271e6d",
+      "5fd20ff893a8961fc660a954",
+      "5c0d688c86f77413ae3407b2",
+      "5cadf6eeae921500134b2799",
+      "5f0596629e22f464da6bbdd9",
+      "5efb0c1bd79ff02a1f5e68d9",
+      "5e023d48186a883be655e551",
+      "6529243824cbe3c74a05e5c1",
+      "68bad8376cb22acf1107a586",
+      "67c540c3d0538d12ec036c08",
+      "5fc382a9d724d907e2077dab",
+      "67dc2648ba5b79876906a166",
+      "5ba26835d4351e0035628ff5",
+      "5cc80f38e4a949001152b560",
+      "5efb0da7a29a85116f6ea05f",
+      "6576f4708ca9c4381d16cd9d",
+      "5efb0cabfb3e451d70735af5",
+      "573719df2459775a626ccbc2",
+      "573603562459776430731618",
+      "62330b3ed4dc74626d570b95",
+      "6a60f36fb3d057447a095aee",
+      "5d6e6911a4b9361bd5780d52",
+      "660137d8481cc6907a0c5cda",
+      "5e85aa1a988a8701445df1f5"
+    ],
+    "SecondBest": [
+      "56dff026d2720bb8668b4567",
+      "56dfef82d2720bbd668b4567",
+      "59e690b686f7746c9f75e848",
+      "54527ac44bdc2d36668b4567",
+      "6a426637ddc63098d100ae67",
+      "59e0d99486f7744a32234762",
+      "64b8725c4b75259c590fa899",
+      "57a0e5022459774d1673f889",
+      "5cadf6e5ae921500113bb973",
+      "59e655cb86f77411dc52a77b",
+      "5a6086ea4f39f99cd479502f",
+      "6768c25aa7b238f14a08d3f6",
+      "560d61e84bdc2da74d8b4571",
+      "5e023d34e8a400319a28ed44",
+      "6529302b8c26af6326029fb7",
+      "68bac6ca653ee6b1e406d978",
+      "67c540cfb032bbdb530201b8",
+      "5fc275cf85fd526b824a571a",
+      "67dc255ee3028a8b120efc48",
+      "5ba2678ad4351e44f824b344",
+      "5cc80f53e4a949000e1ea4f8",
+      "5c925fa22e221601da359b7b",
+      "5a26ac0ec4a28200741e1e18",
+      "5e81f423763d9f754677bf2e",
+      "57371aab2459775a77142f22",
+      "573603c924597764442bd9cb",
+      "62330c18744e5e31df12f516",
+      "668fe62ac62660a5d8071446",
+      "64b8ee384b75259c590fa89b",
+      "6601380580e77cfd080e3418",
+      "5e85a9a6eacf8c039e4e2ac1",
+      "5e85a9f4add9fe03027d9bf1"
+    ],
+    "Average": [
+      "61962b617c6c7b169525f168",
+      "56dff061d2720bb5668b4567",
+      "59e6906286f7746c9f75e847",
+      "60194943740c5d77f6705eea",
+      "6a07208057b2695f9d001e63",
+      "64b7af434b75259c590fa893",
+      "5656d7c34bdc2d9d198b4587",
+      "619636be6db0f2477964e710",
+      "61962d879bb3d20b0946d385",
+      "5c0d668f86f7747ccb7f13b2",
+      "5cadf6ddae9215051e1c23b2",
+      "59e6542b86f77411dc52a77a",
+      "58dd3ad986f77403051cba8f",
+      "5a608bf24f39f98ffc77720e",
+      "59e77a2386f7742ee578960a",
+      "5887431f2459777e1612938f",
+      "68aeed8a8906b00bc800fdd6",
+      "5fc382c1016cce60e8341b20",
+      "67dc212493ce32834b0fa446",
+      "64b6979341772715af0f9c39",
+      "5cc80f67e4a949035e43bbba",
+      "5cc80f8fe4a949033b0224a2",
+      "56d59d3ad2720bdb418b4577",
+      "5c0d56a986f774449d5de529",
+      "6576f93989f0062e741ba952",
+      "5a269f97c4a282000b151807",
+      "5efb0d4f4bc50b58e81710f3",
+      "5ea2a8e200685063ec28c05a",
+      "573718ba2459775a75491131",
+      "57372140245977611f70ee91",
+      "5736026a245977644601dc61",
+      "573602322459776445391df1",
+      "62330bfadc5883093563729b",
+      "66a0d1e0ed648d72fe064d06",
+      "66a0d1f88486c69fce00fdf6",
+      "5d6e6806a4b936088465b17e",
+      "5d6e67fba4b9361bc73bc779",
+      "5d6e6a42a4b9364f07165f52",
+      "5a38ebd9c4a282000d722a5b",
+      "5f647f31b6238e5dd066e196"
+    ]
+  },
+  "LowTierWeaponPresets": {},
+  "MediumTierWeaponPresets": {},
+  "TopTierWeaponPresets": {}
+}
