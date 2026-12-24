@@ -205,7 +205,8 @@ public class GunwrightRefresher(
                             catalog?.AmmoPresets,
                             priceCalculator,
                             includeHighTierAmmo: config?.EnableHighTierAmmoOffers != false)
-                        : 0);
+                        : 0)
+                    + PopulateTarcoinExchange(staging, config?.TarcoinExchange);
 
         PreserveAmmoPurchaseUsage(traderData.Assort, staging.Assort);
 
@@ -257,7 +258,7 @@ public class GunwrightRefresher(
                 var rootTemplate = items!.First(item => item.Id == rootId).Template;
                 if (seenWeaponTemplates.Contains(rootTemplate))
                 {
-                    logger.Warning($"[Gunwright]: Skipping duplicate weapon template '{rootTemplate}' in build '{buildName}'");
+                    //logger.Warning($"[Gunwright]: Skipping duplicate weapon template '{rootTemplate}' in build '{buildName}'");
                     continue;
                 }
 
@@ -390,7 +391,7 @@ public class GunwrightRefresher(
     {
         if (presets is null or { Count: 0 })
         {
-            logger.Warning("[Gunwright]: gunsmith weapon presets not found or empty");
+            //logger.Warning("[Gunwright]: gunsmith weapon presets not found or empty");
             return 0;
         }
 
@@ -432,7 +433,7 @@ public class GunwrightRefresher(
             {
                 if (seenWeaponTemplates.Contains(rootTemplate))
                 {
-                    logger.Warning($"[Gunwright]: Skipping duplicate weapon template '{rootTemplate}' in preset '{name}'");
+                    //logger.Warning($"[Gunwright]: Skipping duplicate weapon template '{rootTemplate}' in preset '{name}'");
                     continue;
                 }
             }
@@ -502,6 +503,82 @@ public class GunwrightRefresher(
             >= 11 and <= 20 => 2,
             _ => 3
         };
+    }
+
+    private int PopulateTarcoinExchange(Trader staging, TarcoinExchangeConfig? exchange)
+    {
+        if (exchange is null
+            || string.IsNullOrWhiteSpace(exchange.TemplateId)
+            || exchange.Roubles <= 0
+            || exchange.Dollars <= 0
+            || exchange.Euros <= 0
+            || exchange.LoyaltyLevel is < 1 or > 4)
+        {
+            logger.Warning("[Gunwright]: Tarcoin exchange config is missing or invalid");
+            return 0;
+        }
+
+        // Only the real Tarcoin is moved into the account balance after purchase
+        if (new MongoId(exchange.TemplateId) != ItemTpl.MONEY_TARCOIN)
+        {
+            logger.Warning(
+                $"[Gunwright]: Skipping Tarcoin exchange - TemplateId must be the Tarcoin ({ItemTpl.MONEY_TARCOIN})");
+            return 0;
+        }
+
+        var template = itemHelper.GetItem(exchange.TemplateId).Value;
+        if (template is null)
+        {
+            logger.Warning(
+                $"[Gunwright]: Skipping Tarcoin exchange - template '{exchange.TemplateId}' not found");
+            return 0;
+        }
+
+        var added = 0;
+        foreach (var currency in new[]
+        {
+            new { Name = "rubles", Count = exchange.Roubles, Template = Money.ROUBLES },
+            new { Name = "dollars", Count = exchange.Dollars, Template = Money.DOLLARS },
+            new { Name = "euros", Count = exchange.Euros, Template = Money.EUROS }
+        })
+        {
+            var itemId = StableId($"tarcoin|{currency.Name}|{exchange.TemplateId}|root");
+            if (staging.Assort.BarterScheme.ContainsKey(itemId))
+            {
+                logger.Warning($"[Gunwright]: Duplicate Tarcoin {currency.Name} offer id, skipping");
+                continue;
+            }
+
+            var items = new List<Item>
+            {
+                new()
+                {
+                    Id = itemId,
+                    Template = exchange.TemplateId,
+                    ParentId = TraderRootParentId,
+                    SlotId = TraderRootParentId,
+                    Upd = new Upd
+                    {
+                        StackObjectsCount = 999999,
+                        UnlimitedCount = true,
+                        BuyRestrictionCurrent = 0,
+                        BuyRestrictionMax = 999999
+                    }
+                }
+            };
+
+            staging.Assort.Items.AddRange(items);
+            staging.Assort.BarterScheme[itemId] =
+            [
+                [new() { Count = currency.Count, Template = currency.Template }]
+            ];
+            staging.Assort.LoyalLevelItems[itemId] = exchange.LoyaltyLevel;
+            added++;
+        }
+
+        logger.Success(
+            $"[Gunwright]: Added Tarcoin exchange offers (LL{exchange.LoyaltyLevel}: {exchange.Roubles} RUB / {exchange.Dollars} USD / {exchange.Euros} EUR)");
+        return added;
     }
 
     private int PopulateCrateOffers(Trader staging, List<CrateOffer>? offers)
@@ -751,6 +828,32 @@ public class GunwrightRefresher(
     {
         var hash = SHA1.HashData(Encoding.UTF8.GetBytes(key));
         return new MongoId(Convert.ToHexString(hash, 0, 12).ToLowerInvariant());
+    }
+
+    public bool IsTarcoinOfferId(string? offerId)
+    {
+        var templateId = GetConfig()?.TarcoinExchange?.TemplateId;
+        if (string.IsNullOrWhiteSpace(templateId) || string.IsNullOrWhiteSpace(offerId))
+        {
+            return false;
+        }
+
+        return string.Equals(templateId, offerId, StringComparison.OrdinalIgnoreCase)
+               || GetTarcoinOfferIds(templateId).Any(id =>
+                   string.Equals(id.ToString(), offerId, StringComparison.OrdinalIgnoreCase));
+    }
+
+    public string? GetTarcoinTemplateId()
+    {
+        var templateId = GetConfig()?.TarcoinExchange?.TemplateId;
+        return string.IsNullOrWhiteSpace(templateId) ? null : templateId;
+    }
+
+    private static IEnumerable<MongoId> GetTarcoinOfferIds(string templateId)
+    {
+        yield return StableId($"tarcoin|rubles|{templateId}|root");
+        yield return StableId($"tarcoin|dollars|{templateId}|root");
+        yield return StableId($"tarcoin|euros|{templateId}|root");
     }
 
     private static HashSet<MongoId> GetSoldRootTemplates(Trader staging)

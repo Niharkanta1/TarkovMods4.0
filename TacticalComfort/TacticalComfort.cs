@@ -115,49 +115,83 @@ public class TacticalComfort(ISptLogger<TacticalComfort> logger, TemplateTable t
         return Task.CompletedTask;
     }
 
-    private static EquipmentCategory? GetCategory(TemplateItem item, TemplateItemProperties properties)
+    // SPT 5.0 nests items under sub-nodes (e.g. ArmorPlate > Plates, Headwear > Helmet),
+    // so use the nearest known ancestor rather than only the direct parent.
+    private EquipmentCategory? GetCategory(TemplateItem item, TemplateItemProperties properties)
     {
+        // Category nodes are not equipment
+        if (string.Equals(item.Type, "Node", StringComparison.OrdinalIgnoreCase))
+        {
+            return null;
+        }
+
+        HashSet<MongoId> visited = [];
         MongoId parentId = item.Parent;
-
-        if (parentId.Equals(BaseClasses.ARMOR))
+        while (visited.Add(parentId))
         {
-            return EquipmentCategory.Armor;
-        }
+            if (parentId.Equals(BaseClasses.ARMOR))
+            {
+                return EquipmentCategory.Armor;
+            }
 
-        if (parentId.Equals(BaseClasses.ARMORED_EQUIPMENT))
-        {
-            return EquipmentCategory.ArmoredEquipment;
-        }
+            if (parentId.Equals(BaseClasses.VEST))
+            {
+                return HasArmor(properties)
+                    ? EquipmentCategory.ArmorRig
+                    : EquipmentCategory.TacticalRig;
+            }
 
-        if (parentId.Equals(BaseClasses.VEST))
-        {
-            return properties.ArmorClass.GetValueOrDefault() > 0
-                ? EquipmentCategory.ArmorRig
-                : EquipmentCategory.TacticalRig;
-        }
+            if (parentId.Equals(BaseClasses.BACKPACK))
+            {
+                return EquipmentCategory.Backpack;
+            }
 
-        if (parentId.Equals(BaseClasses.BACKPACK))
-        {
-            return EquipmentCategory.Backpack;
-        }
+            if (parentId.Equals(BaseClasses.BUILT_IN_INSERTS))
+            {
+                return EquipmentCategory.BuiltInInserts;
+            }
 
-        if (parentId.Equals(BaseClasses.ARMOR_PLATE))
-        {
-            return EquipmentCategory.ArmorPlate;
-        }
+            if (parentId.Equals(BaseClasses.ARMOR_PLATE))
+            {
+                return EquipmentCategory.ArmorPlate;
+            }
 
-        if (parentId.Equals(BaseClasses.BUILT_IN_INSERTS))
-        {
-            return EquipmentCategory.BuiltInInserts;
-        }
+            if (parentId.Equals(BaseClasses.HEADWEAR))
+            {
+                return properties.ArmorClass.GetValueOrDefault() > 0 || HasHelmetPenalty(properties)
+                    ? EquipmentCategory.Helmet
+                    : null;
+            }
 
-        if (parentId.Equals(BaseClasses.HEADWEAR) &&
-            (properties.ArmorClass.GetValueOrDefault() > 0 || HasHelmetPenalty(properties)))
-        {
-            return EquipmentCategory.Helmet;
+            // These sit below ARMORED_EQUIPMENT but are not covered by this mod
+            if (parentId.Equals(BaseClasses.VISORS) || parentId.Equals(BaseClasses.FACE_COVER))
+            {
+                return null;
+            }
+
+            if (parentId.Equals(BaseClasses.ARMORED_EQUIPMENT))
+            {
+                return EquipmentCategory.ArmoredEquipment;
+            }
+
+            if (!_templateTable.Items.TryGetValue(parentId, out TemplateItem? parent) || parent is null)
+            {
+                return null;
+            }
+
+            parentId = parent.Parent;
         }
 
         return null;
+    }
+
+    // Plate carriers have armor class 0 themselves; their protection comes from plate and soft armor slots
+    private static bool HasArmor(TemplateItemProperties properties)
+    {
+        return properties.ArmorClass.GetValueOrDefault() > 0
+            || properties.Slots?.Any(slot =>
+                slot.Name?.Contains("plate", StringComparison.OrdinalIgnoreCase) == true
+                || slot.Name?.Contains("soft_armor", StringComparison.OrdinalIgnoreCase) == true) == true;
     }
 
     private static bool HasHelmetPenalty(TemplateItemProperties properties)

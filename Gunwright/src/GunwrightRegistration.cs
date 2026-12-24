@@ -20,6 +20,7 @@ public class GunwrightRegistration(
     ISptLogger<GunwrightRegistration> logger,
     ModHelper modHelper,
     ImageRouter imageRouter,
+    TemplateTable templateTable,
     TraderConfig traderConfig,
     TimeUtil timeUtil,
     ICloner cloner,
@@ -56,6 +57,27 @@ public class GunwrightRegistration(
 
         var traderAvatar = Path.ChangeExtension(traderBase.Avatar, null);
         imageRouter.AddRoute(traderAvatar, traderImagePath);
+
+        var tarcoinTemplateId = config?.TarcoinExchange?.TemplateId;
+        if (!string.IsNullOrWhiteSpace(tarcoinTemplateId))
+        {
+            var tarcoinId = new MongoId(tarcoinTemplateId);
+            var templates = templateTable.Items;
+            if (templates.TryGetValue(tarcoinId, out var tarcoinTemplate))
+            {
+                if (tarcoinTemplate.Properties is not null)
+                {
+                    tarcoinTemplate.Properties.StackMaxSize = 999999;
+                    tarcoinTemplate.Properties.IsUnbuyable = false;
+                    tarcoinTemplate.Properties.IsUnsaleable = false;
+                }
+            }
+            else
+            {
+                logger.Warning(
+                    $"[Gunwright]: Tarcoin template '{tarcoinTemplateId}' was not found in the item database");
+            }
+        }
 
         if (traderConfig.UpdateTime.All(x => x.TraderId != traderBase.Id))
         {

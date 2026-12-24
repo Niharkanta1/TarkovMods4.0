@@ -127,6 +127,13 @@
     "surname": " ",
     "unlockedByDefault": true
   },
+  "TarcoinExchange": {
+    "TemplateId": "69dd0de23dfe95d9e70b5ebb",
+    "Roubles": 2000,
+    "Dollars": 10,
+    "Euros": 9,
+    "LoyaltyLevel": 1
+  },
   "EnableArmorOffers": true,
   "EnableHighTierAmmoOffers": true,
   "GearPresets": [
