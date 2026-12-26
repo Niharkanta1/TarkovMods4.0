@@ -576,8 +576,7 @@ public class GunwrightRefresher(
             added++;
         }
 
-        logger.Success(
-            $"[Gunwright]: Added Tarcoin exchange offers (LL{exchange.LoyaltyLevel}: {exchange.Roubles} RUB / {exchange.Dollars} USD / {exchange.Euros} EUR)");
+        //logger.Success($"[Gunwright]: Added Tarcoin exchange offers (LL{exchange.LoyaltyLevel}: {exchange.Roubles} RUB / {exchange.Dollars} USD / {exchange.Euros} EUR)");
         return added;
     }
 

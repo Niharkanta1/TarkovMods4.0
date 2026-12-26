@@ -120,7 +120,7 @@
       "excluded_category": [],
       "excluded_id_list": [],
       "price_rate": 0,
-      "quality": "0.99"
+      "quality": "0.05"
     },
     "sell_category": [],
     "sell_modifier_for_prohibited_items": 0,
@@ -1332,12 +1332,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -1485,12 +1481,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -1726,12 +1718,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -1821,12 +1809,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -1867,12 +1851,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -1971,12 +1951,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -2210,12 +2186,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -2269,12 +2241,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -2288,12 +2256,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -2446,12 +2410,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -2474,12 +2434,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -2603,12 +2559,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -2658,12 +2610,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -2695,12 +2643,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -2775,12 +2719,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -2812,12 +2752,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -2867,12 +2803,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -2966,12 +2898,8 @@
         "slotId": "mod_mount_004",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -2994,12 +2922,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -3102,12 +3026,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -3252,12 +3172,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -3390,12 +3306,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -3539,12 +3451,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -3598,12 +3506,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -3675,12 +3579,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -3694,12 +3594,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -3713,12 +3609,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -3835,12 +3727,8 @@
         "slotId": "mod_scope_000",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -3939,12 +3827,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -3958,12 +3842,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -4087,12 +3967,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -4218,12 +4094,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -4371,12 +4243,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -4408,12 +4276,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -4463,12 +4327,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -4531,12 +4391,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -4710,12 +4566,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -4800,12 +4652,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -4819,12 +4667,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -4902,12 +4746,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -4988,12 +4828,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -5090,12 +4926,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           },
@@ -5207,12 +5039,8 @@
         "upd": {
           "SpawnedInSession": true,
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -5304,12 +5132,8 @@
         "upd": {
           "SpawnedInSession": true,
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -5332,12 +5156,8 @@
         "upd": {
           "SpawnedInSession": true,
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -5424,12 +5244,8 @@
         "upd": {
           "SpawnedInSession": true,
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -5534,12 +5350,8 @@
         "upd": {
           "SpawnedInSession": true,
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -5629,14 +5441,8 @@
         "upd": {
           "SpawnedInSession": true,
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0,
-              0
-            ],
-            "ScopesSelectedModes": [
-              0,
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0, 0],
+            "ScopesSelectedModes": [0, 0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -5720,12 +5526,8 @@
         "upd": {
           "SpawnedInSession": true,
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -5832,12 +5634,8 @@
         "upd": {
           "SpawnedInSession": true,
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -5877,12 +5675,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -5895,12 +5689,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -5940,12 +5730,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -6006,12 +5792,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -6042,12 +5824,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -6084,12 +5862,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -6156,12 +5930,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -6258,12 +6028,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -6378,12 +6144,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -6489,12 +6251,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -6507,12 +6265,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -6579,12 +6333,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -6609,12 +6359,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -6705,12 +6451,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -6789,12 +6531,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -6819,12 +6557,8 @@
         "slotId": "mod_tactical",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -6903,12 +6637,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -6927,12 +6657,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -7017,12 +6743,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -7041,12 +6763,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -7131,12 +6849,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -7209,12 +6923,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -7260,12 +6970,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -7407,12 +7113,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -7530,12 +7232,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -7611,12 +7309,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -7677,12 +7371,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -7695,12 +7385,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -7725,12 +7411,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -7863,12 +7545,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -7968,12 +7646,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -8091,12 +7765,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -8193,12 +7863,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -8223,12 +7889,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -8307,12 +7969,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -8397,12 +8055,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -8433,12 +8087,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -8505,12 +8155,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -8523,12 +8169,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -8553,12 +8195,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -8673,12 +8311,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -8691,12 +8325,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -8769,12 +8399,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -8799,12 +8425,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -8835,12 +8457,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -8943,12 +8561,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -8961,12 +8575,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -8979,12 +8589,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -9087,12 +8693,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -9105,12 +8707,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -9129,12 +8727,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -9207,12 +8801,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -9354,12 +8944,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -9372,12 +8958,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -9390,12 +8972,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -9480,12 +9058,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -9546,12 +9120,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -9594,12 +9164,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -9690,12 +9256,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -9720,12 +9282,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -9870,12 +9428,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -9888,12 +9442,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -9906,12 +9456,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -10020,12 +9566,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -10050,12 +9592,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -10092,12 +9630,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -10152,12 +9686,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -10206,12 +9736,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -10224,12 +9750,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -10314,12 +9836,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -10332,12 +9850,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -10374,12 +9888,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -10422,12 +9932,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -10494,12 +10000,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -10524,12 +10026,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -10560,12 +10058,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -10629,12 +10123,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -10767,12 +10257,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -10785,12 +10271,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -10821,12 +10303,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -10935,12 +10413,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -10971,12 +10445,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -10989,12 +10459,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -11049,12 +10515,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -11097,12 +10559,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -11121,12 +10579,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -11217,12 +10671,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -11283,12 +10733,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -11313,12 +10759,8 @@
         "slotId": "mod_mount",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -11403,12 +10845,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -11421,12 +10859,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -11439,12 +10873,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -11535,12 +10965,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -11553,12 +10979,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -11571,12 +10993,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -11697,12 +11115,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -11769,12 +11183,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -11804,12 +11214,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -11948,12 +11354,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -12020,12 +11422,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -12050,12 +11448,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -12197,12 +11591,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -12299,12 +11689,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -12389,12 +11775,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -12407,12 +11789,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -12473,12 +11851,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -12527,12 +11901,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -12662,12 +12032,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -12704,12 +12070,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -12728,12 +12090,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -12758,12 +12116,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -12839,12 +12193,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -12857,12 +12207,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -12905,12 +12251,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -13001,12 +12343,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -13019,12 +12357,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -13043,12 +12377,8 @@
         "slotId": "mod_scope_000",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -13073,12 +12403,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -13148,12 +12474,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -13190,12 +12512,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -13232,12 +12550,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -13298,12 +12612,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -13316,12 +12626,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -13346,12 +12652,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -13475,12 +12777,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -13517,12 +12815,8 @@
         "slotId": "mod_scope_000",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -13535,12 +12829,8 @@
         "slotId": "mod_scope_002",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -13559,12 +12849,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -13691,12 +12977,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -13709,12 +12991,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -13769,12 +13047,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -13826,12 +13100,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -13844,12 +13114,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -13862,12 +13128,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -13997,12 +13259,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -14015,12 +13273,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -14033,12 +13287,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -14117,12 +13367,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -14147,12 +13393,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -14195,12 +13437,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -14285,12 +13523,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -14315,12 +13549,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -14357,12 +13587,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -14510,12 +13736,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -14540,12 +13762,8 @@
         "slotId": "mod_sight_front",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -14576,12 +13794,8 @@
         "slotId": "mod_scope_000",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -14594,12 +13808,8 @@
         "slotId": "mod_scope_001",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -14663,12 +13873,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -14753,12 +13959,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -14771,12 +13973,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -14843,12 +14041,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -14885,12 +14079,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -14909,12 +14099,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -15008,12 +14194,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -15026,12 +14208,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -15062,12 +14240,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -15167,12 +14341,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -15320,12 +14490,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -15395,12 +14561,8 @@
         "slotId": "mod_sight_rear",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
@@ -15437,12 +14599,8 @@
         "slotId": "mod_scope",
         "upd": {
           "Sight": {
-            "ScopesCurrentCalibPointIndexes": [
-              0
-            ],
-            "ScopesSelectedModes": [
-              0
-            ],
+            "ScopesCurrentCalibPointIndexes": [0],
+            "ScopesSelectedModes": [0],
             "SelectedScope": 0,
             "ScopeZoomValue": 0
           }
